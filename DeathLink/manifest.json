@@ -1,0 +1,10 @@
+{
+    "name": "MoneyForKills",
+    "version_number": "1.4.3",
+    "website_url": "",
+    "description": "Links deaths across all players",
+    "dependencies": [
+        "BepInEx-BepInExPack-5.4.2100",
+        "xilophor-StaticNetcodeLib-1.1.1"
+    ]
+}
